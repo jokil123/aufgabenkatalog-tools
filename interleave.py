@@ -5,7 +5,7 @@ from page_groups import extract_page_groups
 
 
 def interleave_pdfs(pdf1_path, pdf2_path, output_path, randomize):
-    print("interleaving ", pdf1_path, " and ", "pdf2_path")
+    print("interleaving", pdf1_path, "and", pdf2_path)
 
     # Read the two PDFs
     reader1 = PdfReader(pdf1_path)

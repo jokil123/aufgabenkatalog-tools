@@ -2,7 +2,7 @@ import fitz
 
 
 def enumerate_pages(input_pdf, output_pdf):
-    print("Numbering Pages of ", input_pdf)
+    print("Numbering Pages of", input_pdf)
     doc = fitz.open(input_pdf)
     # 2. Add page numbering
     # We loop through again to add numbers to all pages

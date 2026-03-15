@@ -3,7 +3,7 @@ import pymupdf  # fitz
 
 
 def redact_answers(input_pdf, output_pdf):
-    print("Redacting answers of ", input_pdf)
+    print("Redacting answers of", input_pdf)
     doc = fitz.open(input_pdf)
 
     redactions = 0
@@ -26,5 +26,5 @@ def redact_answers(input_pdf, output_pdf):
             page.draw_rect(cover_rect, color=(0, 0, 0), fill=(0, 0, 0))
             redactions += 1
 
-    print("Redacted ", redactions, " fields, saving...")
+    print("Redacted", redactions, "fields, saving...")
     doc.save(output_pdf)
