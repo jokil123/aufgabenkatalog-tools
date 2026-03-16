@@ -4,7 +4,7 @@ import re
 
 
 def extract_page_groups(pdf_path) -> Dict[str, List[int]]:
-    print("Extracting groups of", pdf_path, ", this may take a while...")
+    print(f"Extracting groups of {pdf_path}, this may take a while...")
     # Regex pattern for the ID: Looks for a sequence of
     # alphanumeric characters (usually long)
     # The example ID is: 22F52BB461384660E807D9B984D6A3D

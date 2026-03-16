@@ -1,5 +1,6 @@
 import fitz
 import pymupdf  # fitz
+import hashlib
 
 
 def redact_answers(input_pdf, output_pdf):
@@ -28,3 +29,8 @@ def redact_answers(input_pdf, output_pdf):
 
     print("Redacted", redactions, "fields, saving...")
     doc.save(output_pdf)
+
+
+# unique id to make sure pdf's are comparable by name
+def id_from_seed(seed: str):
+    return hashlib.sha256(seed.encode()).hexdigest()[0:3]
